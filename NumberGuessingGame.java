@@ -1,5 +1,3 @@
-package project;
-
 import java.util.Scanner;
 import java.util.Random;
 
@@ -31,4 +29,5 @@ public class NumberGuessingGame {
         System.out.println("You guessed the number in " + guesses + " guesses.");
     }
 }
+
 
