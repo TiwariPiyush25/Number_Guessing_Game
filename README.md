@@ -1,10 +1,6 @@
 # Number_Guessing_Game
 
 ```markdown
-# 🎯 Number Guessing Game (Java)
-
-This is a simple console-based Number Guessing Game written in Java. The program randomly selects a number between 1 and 100, and the user tries to guess it. After each guess, the program provides feedback to guide the user until the correct number is guessed.
-
 ## 🧠 How It Works
 
 - A random number between 1 and 100 is generated.
